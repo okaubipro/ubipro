@@ -3,215 +3,604 @@
 <head>
     <meta charset="UTF-8">
     <meta name="viewport" content="width=device-width, initial-scale=1.0">
-    <title>UBIPRO | 伴走型ビジネスサポート</title>
+    <title>UbiPro | TOKYO CONSULTING GROUP</title>
+    <!-- Tailwind CSS -->
     <script src="https://cdn.tailwindcss.com"></script>
+    <!-- Google Fonts: Noto Serif JP (明朝) & Noto Sans JP (ゴシック) -->
     <link rel="preconnect" href="https://fonts.googleapis.com">
     <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
-    <link href="https://fonts.googleapis.com/css2?family=Inter:wght@300;400;600;700&family=Noto+Sans+JP:wght@300;400;500;700&display=swap" rel="stylesheet">
+    <link href="https://fonts.googleapis.com/css2?family=Noto+Sans+JP:wght@300;400;500;700&family=Noto+Serif+JP:wght@400;700;900&display=swap" rel="stylesheet">
+    <!-- FontAwesome Icons -->
+    <link rel="stylesheet" href="https://cdnjs.cloudflare.com/ajax/libs/font-awesome/6.4.0/css/all.min.css">
+    
     <script>
         tailwind.config = {
             theme: {
                 extend: {
                     fontFamily: {
-                        sans: ['Inter', 'Noto Sans JP', 'sans-serif'],
-                    },
+                        sans: ['Noto Sans JP', 'sans-serif'],
+                        serif: ['Noto Serif JP', 'serif'],
+                    }
                 }
             }
         }
     </script>
+    <style>
+        html { scroll-behavior: smooth; }
+        .hero-overlay { background: rgba(15, 23, 42, 0.65); }
+    </style>
 </head>
-<body class="bg-slate-50 text-slate-800 font-sans selection:bg-emerald-100 selection:text-emerald-800">
+<body class="bg-white text-slate-800 font-sans antialiased">
 
-    <header class="sticky top-0 z-50 bg-white/80 backdrop-blur-md border-b border-slate-100">
-        <div class="max-w-6xl mx-auto px-6 h-16 flex items-center justify-between">
-            <div class="flex items-center gap-2">
-                <span class="text-xl font-black tracking-wider text-slate-900">UBIPRO</span>
+    <!-- HEADER -->
+    <header class="sticky top-0 z-50 bg-white/95 backdrop-blur border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8 h-20 flex items-center justify-between">
+            <!-- Logo area -->
+            <div class="flex items-center gap-3">
+                <div class="w-9 h-9 rounded-full bg-emerald-50 border border-emerald-600 flex items-center justify-center text-emerald-700 font-bold text-xs shadow-sm">
+                    <i class="fa-solid fa-scale-balanced"></i>
+                </div>
+                <div>
+                    <span class="block text-lg font-bold tracking-tight text-slate-900 font-serif">UbiPro</span>
+                    <span class="block text-[8px] text-gray-400 font-bold tracking-widest uppercase">TOKYO CONSULTING GROUP</span>
+                </div>
             </div>
-            <nav class="hidden md:flex items-center gap-8 text-xs font-bold text-slate-500 uppercase tracking-wider">
-                <a href="#services" class="hover:text-slate-900 transition-colors">Services</a>
-                <a href="#booking" class="hover:text-slate-900 transition-colors">Booking</a>
-                <a href="#contact" class="hover:text-slate-900 transition-colors">Contact</a>
+            
+            <!-- Navigation -->
+            <nav class="hidden md:flex items-center gap-8">
+                <a href="#mission" class="group text-center">
+                    <span class="block text-[9px] font-bold text-gray-400 tracking-widest uppercase group-hover:text-[#007a37] transition-colors">MISSION</span>
+                    <span class="text-xs font-medium text-slate-600 group-hover:text-slate-900">理念</span>
+                </a>
+                <a href="#group-structure" class="group text-center">
+                    <span class="block text-[9px] font-bold text-gray-400 tracking-widest uppercase group-hover:text-[#007a37] transition-colors">GROUP</span>
+                    <span class="text-xs font-medium text-slate-600 group-hover:text-slate-900">事業構造</span>
+                </a>
+                <a href="#process" class="group text-center">
+                    <span class="block text-[9px] font-bold text-gray-400 tracking-widest uppercase group-hover:text-[#007a37] transition-colors">PROCESS</span>
+                    <span class="text-xs font-medium text-slate-600 group-hover:text-slate-900">ご相談の流れ</span>
+                </a>
+                <a href="#booking" class="group text-center">
+                    <span class="block text-[9px] font-bold text-gray-400 tracking-widest uppercase group-hover:text-[#007a37] transition-colors">BOOKING</span>
+                    <span class="text-xs font-medium text-slate-600 group-hover:text-slate-900">相談予約</span>
+                </a>
+                <a href="#contact" class="group text-center">
+                    <span class="block text-[9px] font-bold text-gray-400 tracking-widest uppercase group-hover:text-[#007a37] transition-colors">CONTACT</span>
+                    <span class="text-xs font-medium text-slate-600 group-hover:text-slate-900">お問い合わせ</span>
+                </a>
             </nav>
+
+            <!-- CTA Button -->
             <div>
-                <a href="#booking" class="bg-slate-900 hover:bg-slate-800 text-white text-xs font-bold px-4 py-2.5 rounded-full transition-all">
-                    ご相談予約
+                <a href="#contact" class="bg-[#007a37] hover:bg-[#005c29] text-white text-xs font-bold px-5 py-3 rounded-md transition-all flex items-center gap-2 shadow-sm">
+                    <i class="fa-regular fa-paper-plane text-[11px]"></i>
+                    <span>お問い合わせ</span>
                 </a>
             </div>
         </div>
     </header>
 
-    <section class="relative overflow-hidden py-20 lg:py-32 bg-white">
-        <div class="max-w-6xl mx-auto px-6 grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
-            <div class="lg:col-span-7 space-y-6">
-                <span class="inline-block text-xs bg-emerald-50 text-emerald-700 font-bold px-3 py-1 rounded-full">
-                    Professional Business Support
-                </span>
-                <h1 class="text-4xl lg:text-5xl font-black tracking-tight text-slate-900 leading-tight">
-                    ビジネスを加速させる、<br>信頼の伴走型サポート。
+    <!-- HERO SECTION -->
+    <section class="relative min-h-[90vh] flex items-center bg-slate-900 text-white overflow-hidden">
+        <!-- Background Image with exact dusk cityscape overlay mood -->
+        <div class="absolute inset-0 z-0">
+            <img src="https://images.unsplash.com/photo-1540959733332-eab4deceeaf7?auto=format&fit=crop&w=1920&q=80" class="w-full h-full object-cover filter grayscale opacity-40" alt="Tokyo Skyscraper">
+            <div class="absolute inset-0 hero-overlay"></div>
+        </div>
+
+        <div class="relative z-10 max-w-7xl mx-auto px-6 lg:px-8 py-24 w-full flex flex-col justify-between min-h-[80vh]">
+            <div class="max-w-3xl space-y-8 mt-10">
+                <!-- Tag -->
+                <div class="inline-flex items-center gap-2 px-3 py-1 border border-white/20 rounded-full bg-white/5 text-[10px] tracking-widest uppercase text-gray-300 font-medium">
+                    <span class="w-1.5 h-1.5 rounded-full bg-orange-400"></span>
+                    TOKYO CONSULTING GROUP · EST. 2026
+                </div>
+
+                <!-- Main catchphrase (Serif font) -->
+                <h1 class="text-4xl sm:text-5xl lg:text-6xl font-normal leading-tight tracking-normal font-serif">
+                    成長を、公正に、<br>仕組みで届ける。
                 </h1>
-                <p class="text-slate-500 text-sm lg:text-base leading-relaxed max-w-lg">
-                    不動産管理から、専門事務、マーケティング支援、SNS運用まで。貴社の課題に寄り添い、実務レベルで確実な成果をあげるオンラインアウトソーシングを提供します。
+                
+                <!-- Italic Sub text -->
+                <p class="text-emerald-400 italic text-lg sm:text-xl font-serif font-light tracking-wide">
+                    Growth, delivered with fairness and structure.
                 </p>
-                <div class="flex flex-wrap gap-4 pt-2">
-                    <a href="#booking" class="bg-emerald-500 hover:bg-emerald-600 text-white font-bold text-sm px-6 py-3.5 rounded-lg transition-all shadow-lg shadow-emerald-500/20">
-                        無料相談を予約する
+
+                <!-- Paragraph description -->
+                <p class="text-gray-300 text-sm sm:text-base leading-relaxed max-w-2xl font-light">
+                    UbiProは、東京を拠点にする多角経営コンサルティング・ホールディングスです。不動産・保育事務・マーケティング・英語教育・SNS運用/Webデザイン・オンライン事務代行——6つの専門事業がひとつのグループとして連携し、経営者の隣に伴走します。
+                </p>
+
+                <!-- Action Buttons -->
+                <div class="flex flex-wrap gap-4 pt-4">
+                    <a href="#booking" class="bg-[#007a37] hover:bg-[#005c29] text-white text-xs font-bold px-6 py-4 rounded transition-all flex items-center gap-2">
+                        <i class="fa-regular fa-calendar-check"></i>
+                        <span>無料オンライン相談を予約 / Book a consultation</span>
                     </a>
-                    <a href="#services" class="border border-slate-200 hover:border-slate-300 text-slate-600 font-bold text-sm px-6 py-3.5 rounded-lg transition-all">
-                        提供サービスを見る
+                    <a href="#group-structure" class="border border-white/30 hover:border-white/60 text-white text-xs font-bold px-6 py-4 rounded transition-all flex items-center gap-1">
+                        <span>グループ6事業を見る</span>
+                        <i class="fa-solid fa-arrow-right text-[10px]"></i>
                     </a>
                 </div>
             </div>
-            <div class="lg:col-span-5 relative">
-                <div class="absolute -inset-4 bg-emerald-500/10 rounded-2xl blur-2xl"></div>
-                <div class="relative bg-slate-900 rounded-2xl p-8 text-white space-y-6 shadow-xl">
-                    <div class="flex items-center gap-3">
-                        <div class="w-3 h-3 rounded-full bg-red-500"></div>
-                        <div class="w-3 h-3 rounded-full bg-yellow-500"></div>
-                        <div class="w-3 h-3 rounded-full bg-green-500"></div>
+
+            <!-- Hero Bottom Statistics Metadata Grid -->
+            <div class="grid grid-cols-2 md:grid-cols-4 gap-8 pt-12 mt-16 border-t border-white/10">
+                <div class="border-l border-emerald-600 pl-4">
+                    <div class="text-3xl font-light font-serif">6</div>
+                    <div class="text-[9px] text-gray-400 font-bold uppercase tracking-widest mt-1">Group Services<br><span class="font-normal text-gray-500 text-[8px]">グループ事業</span></div>
+                </div>
+                <div class="border-l border-emerald-600 pl-4">
+                    <div class="text-3xl font-light font-serif">2022</div>
+                    <div class="text-[9px] text-gray-400 font-bold uppercase tracking-widest mt-1">Founded as ProOnline<br><span class="font-normal text-gray-500 text-[8px]">前身創業</span></div>
+                </div>
+                <div class="border-l border-emerald-600 pl-4">
+                    <div class="text-3xl font-light font-serif">2026</div>
+                    <div class="text-[9px] text-gray-400 font-bold uppercase tracking-widest mt-1">Rebranded to UbiPro<br><span class="font-normal text-gray-500 text-[8px]">リブランド</span></div>
+                </div>
+                <div class="border-l border-emerald-600 pl-4">
+                    <div class="text-3xl font-light font-serif">100%</div>
+                    <div class="text-[9px] text-gray-400 font-bold uppercase tracking-widest mt-1">Tokyo Based Experts<br><span class="font-normal text-gray-500 text-[8px]">東京拠点</span></div>
+                </div>
+            </div>
+        </div>
+        <!-- Scroll indicator line -->
+        <div class="absolute bottom-4 left-1/2 -translate-x-1/2 flex flex-col items-center gap-2">
+            <span class="text-[8px] text-gray-500 uppercase tracking-widest font-bold font-mono">Scroll</span>
+            <div class="w-[1px] h-8 bg-white/20 relative overflow-hidden">
+                <div class="absolute top-0 left-0 w-full h-1/2 bg-emerald-500 animate-bounce"></div>
+            </div>
+        </div>
+    </section>
+
+    <!-- MISSION SECTION -->
+    <section id="mission" class="py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-start">
+                
+                <!-- Left Details Area -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="flex items-center gap-2 text-[#007a37] font-bold text-[10px] tracking-widest uppercase">
+                        <span class="w-4 h-[1px] bg-[#007a37]"></span> OUR MISSION
                     </div>
-                    <div class="space-y-4 font-mono text-xs text-slate-400">
-                        <p><span class="text-emerald-400">const</span> partner = "UBIPRO";</p>
-                        <p><span class="text-emerald-400">const</span> services = [</p>
-                        <p class="pl-4">"不動産管理", "保育専門事務", "マーケティング支援",</p>
-                        <p class="pl-4">"英語教育＆英語託児", "SNS運用・Webデザイン", "オンライン事務"</p>
-                        <p class font-mono>];</p>
-                        <p class="text-emerald-400">console.log("Your business is now fully optimized.");</p>
+                    <h2 class="text-3xl sm:text-4xl font-normal text-slate-900 font-serif leading-tight">
+                        名刺一枚の信頼を、<br>事業成長に変えていく。
+                    </h2>
+                    <p class="text-emerald-600 italic text-base font-serif font-light">
+                        Turning the trust of a business card into real business growth.
+                    </p>
+                    <div class="text-sm text-slate-600 leading-relaxed space-y-4 pt-2 font-light">
+                        <p>
+                            UbiProは、Google、日本M&A、大手商社出身のメンバーが集まり、コンサルティング・オペレーション・クリエイティブを一体で提供するホールディングス体制を採用しています。単発のコンサルではなく、実行部隊まで含めて経営者を支える——それが私たちの提供価値です。
+                        </p>
+                        <p class="text-gray-400 italic text-xs leading-relaxed">
+                            UbiPro brings together operators from Google, Nihon M&A Center, and major sogo shosha (trading houses) under one holdings structure. We combine consulting, operations, and creative delivery — so leaders get advice and execution from the same team.
+                        </p>
+                    </div>
+                    <div class="flex items-center gap-4 pt-4">
+                        <a href="#group-structure" class="bg-[#007a37] hover:bg-[#005c29] text-white text-xs font-bold px-5 py-3.5 rounded transition-all flex items-center gap-1">
+                            <span>グループ構造を見る</span>
+                            <i class="fa-solid fa-arrow-right text-[10px]"></i>
+                        </a>
+                        <a href="#booking" class="border border-gray-200 hover:bg-slate-50 text-slate-700 text-xs font-bold px-5 py-3.5 rounded transition-all flex items-center gap-2">
+                            <i class="fa-regular fa-calendar text-gray-400"></i>
+                            <span>相談日程を確認する</span>
+                        </a>
+                    </div>
+                </div>
+
+                <!-- Right Pillars UI Card -->
+                <div class="lg:col-span-5 bg-slate-50/60 border border-slate-100 rounded-2xl p-8 shadow-sm">
+                    <!-- Three Main Values -->
+                    <div class="grid grid-cols-3 gap-4 text-center border-b border-gray-200/60 pb-6 mb-6">
+                        <div class="space-y-1.5">
+                            <div class="w-10 h-10 rounded-full bg-emerald-50 text-[#007a37] flex items-center justify-center mx-auto text-sm shadow-sm"><i class="fa-solid fa-seedling"></i></div>
+                            <div class="text-xs font-bold text-slate-800">成長</div>
+                            <div class="text-[8px] text-gray-400 uppercase font-bold tracking-wider">Growth</div>
+                        </div>
+                        <div class="space-y-1.5">
+                            <div class="w-10 h-10 rounded-full bg-emerald-50 text-[#007a37] flex items-center justify-center mx-auto text-sm shadow-sm"><i class="fa-solid fa-scale-balanced"></i></div>
+                            <div class="text-xs font-bold text-slate-800">公正</div>
+                            <div class="text-[8px] text-gray-400 uppercase font-bold tracking-wider">Fairness</div>
+                        </div>
+                        <div class="space-y-1.5">
+                            <div class="w-10 h-10 rounded-full bg-emerald-50 text-[#007a37] flex items-center justify-center mx-auto text-sm shadow-sm"><i class="fa-solid fa-gear"></i></div>
+                            <div class="text-xs font-bold text-slate-800">仕組み</div>
+                            <div class="text-[8px] text-gray-400 uppercase font-bold tracking-wider">System</div>
+                        </div>
+                    </div>
+
+                    <!-- Founding DNA List -->
+                    <div class="space-y-4">
+                        <h4 class="text-[9px] font-bold text-gray-400 tracking-widest uppercase">Founding DNA</h4>
+                        <div class="space-y-3.5">
+                            <div class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-emerald-600 text-xs mt-0.5"></i>
+                                <div>
+                                    <p class="text-xs font-bold text-slate-900">Google 出身のプロダクト思考</p>
+                                    <p class="text-[10px] text-gray-400">Product thinking from ex-Google</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-emerald-600 text-xs mt-0.5"></i>
+                                <div>
+                                    <p class="text-xs font-bold text-slate-900">日本M&A出身の事業ファイナンス</p>
+                                    <p class="text-[10px] text-gray-400">Deal-making from Nihon M&A Center</p>
+                                </div>
+                            </div>
+                            <div class="flex items-start gap-2.5">
+                                <i class="fa-solid fa-check text-emerald-600 text-xs mt-0.5"></i>
+                                <div>
+                                    <p class="text-xs font-bold text-slate-900">大手商社出身のオペレーション力</p>
+                                    <p class="text-[10px] text-gray-400">Operations from a top sogo shosha</p>
+                                </div>
+                            </div>
+                        </div>
+                    </div>
+
+                </div>
+            </div>
+        </div>
+    </section>
+
+    <!-- GROUP STRUCTURE (TREE MAP DIAGRAM) -->
+    <section id="group-structure" class="py-24 bg-slate-50 border-t border-b border-gray-100">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="text-center max-w-3xl mx-auto mb-16 space-y-4">
+                <div class="flex items-center justify-center gap-2 text-[#007a37] font-bold text-[10px] tracking-widest uppercase">
+                    <span class="w-4 h-[1px] bg-[#007a37]"></span> GROUP STRUCTURE <span class="w-4 h-[1px] bg-[#007a37]"></span>
+                </div>
+                <h2 class="text-3xl sm:text-4xl font-normal text-slate-900 font-serif leading-tight">
+                    ひとつのUbiProの下に、<br class="sm:hidden">6つの専門事業。
+                </h2>
+                <p class="text-emerald-600 italic text-base font-serif font-light">One holdings company. Six specialized services.</p>
+                <p class="text-xs text-slate-500 leading-relaxed font-light max-w-2xl mx-auto">
+                    UbiProは、専門特化した6つのグループサービスを束ねるホールディングス体制を採用しています。前身のオンライン事務代行「ProOnline」も、いまはグループ内の一事業として位置付けています。
+                </p>
+            </div>
+
+            <!-- Clean CSS Tree Structure Visualization -->
+            <div class="relative hidden lg:block mb-16 max-w-4xl mx-auto">
+                <div class="flex flex-col items-center">
+                    <!-- Central Hub Card -->
+                    <div class="relative bg-[#021329] text-white px-8 py-5 rounded-xl border border-slate-800 shadow-md text-center w-64 z-10">
+                        <span class="absolute -top-2.5 left-1/2 -translate-x-1/2 bg-orange-500 text-white font-bold text-[8px] tracking-widest px-2 py-0.5 rounded-md uppercase">Holdings</span>
+                        <div class="flex items-center justify-center gap-2 mt-1">
+                            <div class="w-5 h-5 rounded-full bg-white/10 flex items-center justify-center text-[10px]"><i class="fa-solid fa-scale-balanced text-emerald-400"></i></div>
+                            <span class="font-bold text-sm tracking-wide font-serif">UbiPro</span>
+                        </div>
+                        <span class="block text-[8px] text-slate-400 tracking-wider font-mono mt-0.5">TOKYO CONSULTING GROUP</span>
+                    </div>
+                    
+                    <!-- Vertical line from Hub -->
+                    <div class="w-[1px] h-12 bg-emerald-600"></div>
+                    
+                    <!-- Horizontal branch lines line -->
+                    <div class="w-[83%] h-[1px] bg-emerald-600"></div>
+                    
+                    <!-- Branch vertical drops -->
+                    <div class="w-[83%] flex justify-between">
+                        <div class="w-[1px] h-6 bg-emerald-600"></div>
+                        <div class="w-[1px] h-6 bg-emerald-600"></div>
+                        <div class="w-[1px] h-6 bg-emerald-600"></div>
+                    </div>
+                </div>
+            </div>
+
+            <!-- 6 SPECIALIZED SERVICE CARDS GRID -->
+            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-8">
+                <!-- Card 01 -->
+                <div class="bg-white border-t-[3px] border-[#007a37] border-x border-b border-gray-200/60 rounded-xl p-6 shadow-sm hover:shadow-md transition flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start">
+                            <div class="w-10 h-10 bg-emerald-50 text-[#007a37] rounded-lg flex items-center justify-center text-sm"><i class="fa-solid fa-house-chimney"></i></div>
+                            <span class="text-[9px] font-mono font-bold text-gray-400 uppercase tracking-widest">Service 01</span>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="text-[9px] font-bold text-[#007a37] uppercase tracking-wider block">PRO ESTATE</span>
+                            <h3 class="text-lg font-bold text-slate-900">不動産管理</h3>
+                            <p class="text-[10px] text-gray-400 italic font-serif">Real Estate Management</p>
+                        </div>
+                        <div class="space-y-2 border-t border-gray-100 pt-3">
+                            <h4 class="text-xs font-bold text-slate-800">不動産売買・賃貸のトータルサポート</h4>
+                            <p class="text-[10px] text-gray-400 italic">Full-cycle support for property sales & leasing</p>
+                            <p class="text-xs text-slate-500 leading-relaxed font-light">都心マンション・投資物件・法人向け社宅など、売買から賃貸管理までワンストップで対応。宅建士・不動産鑑定士が資産価値の最大化を支援します。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between border-t border-gray-50 pt-4 text-[10px]">
+                        <span class="text-gray-400"><i class="fa-solid fa-link mr-1"></i>Group of UbiPro</span>
+                        <a href="#contact" class="text-[#007a37] font-bold hover:underline flex items-center gap-0.5">詳しく相談 <i class="fa-solid fa-chevron-right text-[8px]"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 02 -->
+                <div class="bg-white border-t-[3px] border-blue-800 border-x border-b border-gray-200/60 rounded-xl p-6 shadow-sm hover:shadow-md transition flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start">
+                            <div class="w-10 h-10 bg-blue-50 text-blue-800 rounded-lg flex items-center justify-center text-sm"><i class="fa-solid fa-users-gear"></i></div>
+                            <span class="text-[9px] font-mono font-bold text-gray-400 uppercase tracking-widest">Service 02</span>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="text-[9px] font-bold text-blue-800 uppercase tracking-wider block">PROSKU</span>
+                            <h3 class="text-lg font-bold text-slate-900">保育専門事務</h3>
+                            <p class="text-[10px] text-gray-400 italic font-serif">Nursery Back-Office</p>
+                        </div>
+                        <div class="space-y-2 border-t border-gray-100 pt-3">
+                            <h4 class="text-xs font-bold text-slate-800">看護師スタッフによる保育施設向け事務支援</h4>
+                            <p class="text-[10px] text-gray-400 italic">Nurse-led administrative support for nurseries</p>
+                            <p class="text-xs text-slate-500 leading-relaxed font-light">認可・認証保育所の運営に精通した看護師資格保持者が、労務・登降園管理・保健業務など保育現場特有の事務をまるごと巻き取ります。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between border-t border-gray-50 pt-4 text-[10px]">
+                        <span class="text-gray-400"><i class="fa-solid fa-link mr-1"></i>Group of UbiPro</span>
+                        <a href="#contact" class="text-[#007a37] font-bold hover:underline flex items-center gap-0.5">詳しく相談 <i class="fa-solid fa-chevron-right text-[8px]"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 03 -->
+                <div class="bg-white border-t-[3px] border-emerald-600 border-x border-b border-gray-200/60 rounded-xl p-6 shadow-sm hover:shadow-md transition flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start">
+                            <div class="w-10 h-10 bg-emerald-50 text-emerald-600 rounded-lg flex items-center justify-center text-sm"><i class="fa-solid fa-chart-line"></i></div>
+                            <span class="text-[9px] font-mono font-bold text-gray-400 uppercase tracking-widest">Service 03</span>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="text-[9px] font-bold text-emerald-600 uppercase tracking-wider block">MARKETING GUEST</span>
+                            <h3 class="text-lg font-bold text-slate-900">マーケティング支援</h3>
+                            <p class="text-[10px] text-gray-400 italic font-serif">Growth Marketing</p>
+                        </div>
+                        <div class="space-y-2 border-t border-gray-100 pt-3">
+                            <h4 class="text-xs font-bold text-slate-800">経験豊富なマーケターによる課題解決</h4>
+                            <p class="text-[10px] text-gray-400 italic">Senior marketers solving your growth bottlenecks</p>
+                            <p class="text-xs text-slate-500 leading-relaxed font-light">大手事業会社・広告代理店出身のマーケターが、事業戦略・チャネル設計・広告運用・データ分析まで、事業成長のボトルネックを解きほぐします。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between border-t border-gray-50 pt-4 text-[10px]">
+                        <span class="text-gray-400"><i class="fa-solid fa-link mr-1"></i>Group of UbiPro</span>
+                        <a href="#contact" class="text-[#007a37] font-bold hover:underline flex items-center gap-0.5">詳しく相談 <i class="fa-solid fa-chevron-right text-[8px]"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 04 -->
+                <div class="bg-white border-t-[3px] border-orange-500 border-x border-b border-gray-200/60 rounded-xl p-6 shadow-sm hover:shadow-md transition flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start">
+                            <div class="w-10 h-10 bg-orange-50 text-orange-600 rounded-lg flex items-center justify-center text-sm"><i class="fa-solid fa-language"></i></div>
+                            <span class="text-[9px] font-mono font-bold text-gray-400 uppercase tracking-widest">Service 04</span>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="text-[9px] font-bold text-orange-500 uppercase tracking-wider block">ENGHOUSE</span>
+                            <h3 class="text-lg font-bold text-slate-900">英語塾 & 英語託児</h3>
+                            <p class="text-[10px] text-gray-400 italic font-serif">English School & Childcare</p>
+                        </div>
+                        <div class="space-y-2 border-t border-gray-100 pt-3">
+                            <h4 class="text-xs font-bold text-slate-800">平日夜間・土日対応。英語による託児所も展開</h4>
+                            <p class="text-[10px] text-gray-400 italic">Weeknights & weekends. Includes English-only childcare</p>
+                            <p class="text-xs text-slate-500 leading-relaxed font-light">共働き家庭のスケジュールに寄り添い、平日夜間・土日に英語レッスンを提供。英語のみで運営する託児サービスも併設し、幼少期からの英語環境を実現します。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between border-t border-gray-50 pt-4 text-[10px]">
+                        <span class="text-gray-400"><i class="fa-solid fa-link mr-1"></i>Group of UbiPro</span>
+                        <a href="#contact" class="text-[#007a37] font-bold hover:underline flex items-center gap-0.5">詳しく相談 <i class="fa-solid fa-chevron-right text-[8px]"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 05 -->
+                <div class="bg-white border-t-[3px] border-emerald-700 border-x border-b border-gray-200/60 rounded-xl p-6 shadow-sm hover:shadow-md transition flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start">
+                            <div class="w-10 h-10 bg-emerald-50 text-emerald-800 rounded-lg flex items-center justify-center text-sm"><i class="fa-solid fa-palette"></i></div>
+                            <span class="text-[9px] font-mono font-bold text-gray-400 uppercase tracking-widest">Service 05</span>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="text-[9px] font-bold text-emerald-700 uppercase tracking-wider block">PRODESIGN</span>
+                            <h3 class="text-lg font-bold text-slate-900">SNS運用 / Webデザイン</h3>
+                            <p class="text-[10px] text-gray-400 italic font-serif">SNS Marketing & Web Design</p>
+                        </div>
+                        <div class="space-y-2 border-t border-gray-100 pt-3">
+                            <h4 class="text-xs font-bold text-slate-800">SNS投稿画像作成・Webデザインを一括サポート</h4>
+                            <p class="text-[10px] text-gray-400 italic">Social visuals and web design in one package</p>
+                            <p class="text-xs text-slate-500 leading-relaxed font-light">Instagram・X・LinkedInの投稿クリエイティブから、ランディングページ・コーポレートサイトのデザイン・構築まで、ブランドの世界観を一貫して設計・運用します。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between border-t border-gray-50 pt-4 text-[10px]">
+                        <span class="text-gray-400"><i class="fa-solid fa-link mr-1"></i>Group of UbiPro</span>
+                        <a href="#contact" class="text-[#007a37] font-bold hover:underline flex items-center gap-0.5">詳しく相談 <i class="fa-solid fa-chevron-right text-[8px]"></i></a>
+                    </div>
+                </div>
+
+                <!-- Card 06 -->
+                <div class="bg-white border-t-[3px] border-blue-900 border-x border-b border-gray-200/60 rounded-xl p-6 shadow-sm hover:shadow-md transition flex flex-col justify-between space-y-6">
+                    <div class="space-y-4">
+                        <div class="flex justify-between items-start">
+                            <div class="w-10 h-10 bg-blue-50 text-blue-900 rounded-lg flex items-center justify-center text-sm"><i class="fa-solid fa-laptop-code"></i></div>
+                            <span class="text-[9px] font-mono font-bold text-gray-400 uppercase tracking-widest">Service 06</span>
+                        </div>
+                        <div class="space-y-1">
+                            <span class="text-[9px] font-bold text-blue-900 uppercase tracking-wider block">PROONLINE</span>
+                            <h3 class="text-lg font-bold text-slate-900">オンライン事務代行</h3>
+                            <p class="text-[10px] text-gray-400 italic font-serif">Online Back-Office</p>
+                        </div>
+                        <div class="space-y-2 border-t border-gray-100 pt-3">
+                            <h4 class="text-xs font-bold text-slate-800">必要な時間だけ依頼できるオンライン事務サポート</h4>
+                            <p class="text-[10px] text-gray-400 italic">Pay-as-you-need online administrative support</p>
+                            <p class="text-xs text-slate-500 leading-relaxed font-light">UbiProの前身事業。経理・スケジュール調整・資料作成・顧客対応など、必要な時間だけスポットで依頼できる、オンライン専業の事務代行チーム。</p>
+                        </div>
+                    </div>
+                    <div class="flex items-center justify-between border-t border-gray-50 pt-4 text-[10px]">
+                        <span class="text-gray-400"><i class="fa-solid fa-link mr-1"></i>Group of UbiPro</span>
+                        <a href="#contact" class="text-[#007a37] font-bold hover:underline flex items-center gap-0.5">詳しく相談 <i class="fa-solid fa-chevron-right text-[8px]"></i></a>
+                    </div>
+                </div>
+            </div>
+
+        </div>
+    </section>
+
+    <!-- OUR TEAM SECTION -->
+    <section class="py-28 bg-white">
+        <div class="max-w-7xl mx-auto px-6 lg:px-8">
+            <div class="grid grid-cols-1 lg:grid-cols-12 gap-12 items-center">
+                <!-- Left: Team Photo with labels -->
+                <div class="lg:col-span-5 relative">
+                    <div class="rounded-xl overflow-hidden shadow-md aspect-[4/3] bg-slate-100 relative group">
+                        <img src="https://images.unsplash.com/photo-1600880292203-757bb62b4baf?auto=format&fit=crop&w=800&q=80" alt="UbiPro Team" class="w-full h-full object-cover">
+                        <div class="absolute bottom-4 left-4 flex gap-2">
+                            <span class="bg-black/70 backdrop-blur text-white text-[9px] font-bold tracking-widest uppercase px-2 py-1 rounded">3 Secretaries</span>
+                            <span class="bg-[#007a37] text-white text-[9px] font-bold tracking-widest uppercase px-2 py-1 rounded">Tokyo HQ</span>
+                        </div>
+                    </div>
+                </div>
+
+                <!-- Right: Content details -->
+                <div class="lg:col-span-7 space-y-6">
+                    <div class="flex items-center gap-2 text-[#007a37] font-bold text-[10px] tracking-widest uppercase">
+                        <span class="w-4 h-[1px] bg-[#007a37]"></span> OUR TEAM
+                    </div>
+                    <h2 class="text-3xl sm:text-4xl font-normal text-slate-900 font-serif leading-tight">
+                        経験と実行力が、<br>ひとつのチームに。
+                    </h2>
+                    <p class="text-emerald-600 italic text-sm font-serif font-light">Experience and execution, now in one team.</p>
+                    
+                    <div class="text-slate-600 text-xs sm:text-sm leading-relaxed space-y-4 font-light">
+                        <p>
+                            2022年に個人事業主として屋号「ProOnline」で創業。オンライン事務代行事業を軸に、経営者・スタートアップ・地域企業の裏方を4年間支えてきました。2026年、これまで積み上げてきた実力を活かし、UbiProとしてホールディングス化。秘書3名・コンサルタント2名のチームで、6つの専門事業を推進しています。
+                        </p>
+                        <p class="text-gray-400 italic text-xs">
+                            Founded ProOnline as a solo online back-office practice in 2022, supporting founders, startups and local businesses for four years. In 2026 the practice was reorganized into UbiPro, a holdings structure now powered by a team of 3 secretaries and 2 consultants driving six specialized services.
+                        </p>
+                    </div>
+
+                    <!-- 3 Profile Highlight Cards -->
+                    <div class="grid grid-cols-1 sm:grid-cols-3 gap-4 pt-4">
+                        <div class="bg-slate-50 border border-slate-100 p-4 rounded-xl space-y-1">
+                            <div class="w-7 h-7 rounded-lg bg-slate-900 text-white flex items-center justify-center text-[10px] font-bold">G</div>
+                            <div class="text-xs font-bold text-slate-900 pt-1">Google 出身</div>
+                            <div class="text-[8px] text-emerald-700 uppercase font-bold tracking-wider">Product & Growth</div>
+                        </div>
+                        <div class="bg-slate-50 border border-slate-100 p-4 rounded-xl space-y-1">
+                            <div class="w-7 h-7 rounded-lg bg-slate-900 text-white flex items-center justify-center text-[10px] font-bold"><i class="fa-solid fa-handshake-simple"></i></div>
+                            <div class="text-xs font-bold text-slate-900 pt-1">日本M&A 出身</div>
+                            <div class="text-[8px] text-emerald-700 uppercase font-bold tracking-wider">Deal Advisory</div>
+                        </div>
+                        <div class="bg-slate-50 border border-slate-100 p-4 rounded-xl space-y-1">
+                            <div class="w-7 h-7 rounded-lg bg-slate-900 text-white flex items-center justify-center text-[10px] font-bold"><i class="fa-solid fa-earth-americas"></i></div>
+                            <div class="text-xs font-bold text-slate-900 pt-1">大手商社 出身</div>
+                            <div class="text-[8px] text-emerald-700 uppercase font-bold tracking-wider">Global Operations</div>
+                        </div>
+                    </div>
+
+                    <!-- Bottom Notice Alert Info -->
+                    <div class="bg-emerald-50/40 border border-emerald-100 rounded-lg p-3.5 flex gap-3 text-[10px] text-slate-500 leading-relaxed">
+                        <i class="fa-solid fa-user-shield text-emerald-600 mt-0.5 text-xs"></i>
+                        <p>各メンバーの詳細なプロフィールは、お問い合わせ後のご相談時にご紹介しています。実名・実写の公開は控え、創業メンバーの経歴ハイライトのみを掲載しています。</p>
                     </div>
                 </div>
             </div>
         </div>
     </section>
 
-    <section id="services" class="py-20 bg-slate-50">
-        <div class="max-w-6xl mx-auto px-6">
-            <div class="text-center max-w-xl mx-auto mb-16 space-y-3">
-                <span class="text-xs text-emerald-600 font-bold tracking-wider uppercase">Our Services</span>
-                <h2 class="text-3xl font-bold text-slate-900">幅広く専門的なサポート領域</h2>
-                <p class="text-slate-500 text-sm">各分野のスペシャリストが、貴社のチームの一員として実務を支援します。</p>
-            </div>
-
-            <div class="grid grid-cols-1 md:grid-cols-2 lg:grid-cols-3 gap-6">
-                <div class="bg-white p-8 rounded-xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow space-y-4">
-                    <span class="text-xs bg-slate-100 text-slate-800 font-bold px-2 py-1 rounded">01</span>
-                    <h3 class="text-base font-bold text-slate-900">不動産管理</h3>
-                    <p class="text-slate-500 text-xs leading-relaxed">オーナー様や入居者様対応、契約書の作成から更新業務まで、不動産管理の日常業務をスマートに代行します。</p>
-                </div>
-                <div class="bg-white p-8 rounded-xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow space-y-4">
-                    <span class="text-xs bg-slate-100 text-slate-800 font-bold px-2 py-1 rounded">02</span>
-                    <h3 class="text-base font-bold text-slate-900">保育専門事務</h3>
-                    <p class="text-slate-500 text-xs leading-relaxed">複雑な自治体向け申請書類の作成、監査対策、スタッフのシフト管理など、専門性の高い保育園事務を支援します。</p>
-                </div>
-                <div class="bg-white p-8 rounded-xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow space-y-4">
-                    <span class="text-xs bg-slate-100 text-slate-800 font-bold px-2 py-1 rounded">03</span>
-                    <h3 class="text-base font-bold text-slate-900">マーケティング支援</h3>
-                    <p class="text-slate-500 text-xs leading-relaxed">市場調査や競合分析、アライアンス先開拓のサポート、リストアップなど、攻めのビジネスに必要な実務を支えます。</p>
-                </div>
-                <div class="bg-white p-8 rounded-xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow space-y-4">
-                    <span class="text-xs bg-slate-100 text-slate-800 font-bold px-2 py-1 rounded">04</span>
-                    <h3 class="text-base font-bold text-slate-900">英語塾＆英語託児</h3>
-                    <p class="text-slate-500 text-xs leading-relaxed">グローバル人材を育てる英語プログラムの企画・運営、託児施設のオペレーション構築や、英語での保護者コミュニケーションを支援します。</p>
-                </div>
-                <div class="bg-white p-8 rounded-xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow space-y-4">
-                    <span class="text-xs bg-slate-100 text-slate-800 font-bold px-2 py-1 rounded">05</span>
-                    <h3 class="text-base font-bold text-slate-900">SNS運用・Webデザイン</h3>
-                    <p class="text-slate-500 text-xs leading-relaxed">InstagramやXなどのアカウント運用から、投稿クリエイティブの制作、ホームページやLPのデザイン・構築まで一貫して引き受けます。</p>
-                </div>
-                <div class="bg-white p-8 rounded-xl border border-slate-100 shadow-sm hover:shadow-md transition-shadow space-y-4">
-                    <span class="text-xs bg-slate-100 text-slate-800 font-bold px-2 py-1 rounded">06</span>
-                    <h3 class="text-base font-bold text-slate-900">オンライン事務代行</h3>
-                    <p class="text-slate-500 text-xs leading-relaxed">スケジュール調整、メール返信代行、データ入力、リサーチなど、ノンコア業務を巻き取り、コア業務に集中できる環境を作ります。</p>
-                </div>
-            </div>
-        </div>
-    </section>
-
-    <section id="booking" class="py-20 bg-white">
+    <!-- BOOKING SECTION (REAL INTEGRATED CALENDLY) -->
+    <section id="booking" class="py-24 bg-slate-50 border-t border-b border-gray-100">
         <div class="max-w-4xl mx-auto px-6">
             <div class="text-center mb-12 space-y-3">
-                <span class="text-xs text-emerald-600 font-bold tracking-wider uppercase">Booking</span>
-                <h2 class="text-3xl font-bold text-slate-900">オンライン無料相談</h2>
-                <p class="text-slate-500 text-sm">ご都合の良い日時を以下からご自由にお選びください。自動でカレンダーに登録されます。</p>
+                <span class="text-[10px] text-[#007a37] font-bold tracking-widest uppercase block">Booking</span>
+                <h2 class="text-3xl font-normal text-slate-900 font-serif">オンライン無料相談</h2>
+                <p class="text-slate-500 text-xs">ご都合の良い日時を以下からご自由にお選びください。自動的にあなたのカレンダーとSlackへ登録されます。</p>
             </div>
             
-            <div class="bg-white rounded-2xl border border-slate-100 shadow-xl overflow-hidden">
-                <div class="p-4 bg-slate-900 flex items-center justify-between">
-                    <div class="flex items-center gap-2">
-                        <span class="w-3 h-3 rounded-full bg-emerald-500 animate-pulse"></span>
-                        <span class="text-white text-xs font-bold">予約システム連携済み (Calendly)</span>
-                    </div>
+            <!-- Calendly Live Framework Widget Container -->
+            <div class="bg-white rounded-2xl border border-gray-200/80 shadow-xl overflow-hidden">
+                <div class="p-3 bg-[#021329] flex items-center gap-2">
+                    <span class="w-2 h-2 rounded-full bg-emerald-400 animate-ping"></span>
+                    <span class="text-white text-[10px] font-bold tracking-wider">リアルタイム予約受付中</span>
                 </div>
-                <div class="calendly-inline-widget" data-url="https://calendly.com/asdasd4340/30min?hide_landing_page_details=1&hide_gdpr_banner=1" style="min-width:320px;height:700px;"></div>
+                <!-- Real Calendly Widget Embedded -->
+                <div class="calendly-inline-widget" data-url="https://calendly.com/asdasd4340/30min?hide_landing_page_details=1&hide_gdpr_banner=1" style="min-width:320px;height:680px;"></div>
                 <script type="text/javascript" src="https://assets.calendly.com/assets/external/widget.js" async></script>
             </div>
         </div>
     </section>
 
-    <section id="contact" class="py-20 bg-slate-50">
+    <!-- CONTACT SECTION (REAL INTEGRATED FORMSPREE) -->
+    <section id="contact" class="py-24 bg-white">
         <div class="max-w-xl mx-auto px-6">
-            <div class="bg-white rounded-2xl border border-slate-100 p-8 shadow-xl space-y-6">
-                <div class="flex items-center gap-3">
+            
+            <div class="bg-white rounded-2xl border border-gray-200/80 p-8 shadow-xl space-y-6">
+                <div class="flex items-center gap-3 border-b border-gray-100 pb-4">
                     <span class="text-xs bg-slate-900 text-white font-bold px-2.5 py-1 rounded">03</span>
-                    <h3 class="text-base font-bold text-slate-900">お問い合わせフォーム / INQUIRY FORM</h3>
+                    <div>
+                        <h3 class="text-base font-bold text-slate-900">お問い合わせフォーム</h3>
+                        <p class="text-[9px] text-gray-400 font-bold uppercase tracking-wider">INQUIRY FORM</p>
+                    </div>
                 </div>
                 
-                <form action="https://formspree.io/f/xgogardy" method="POST" class="space-y-5">
+                <!-- Formspree Production Destination Endpoint Link Added -->
+                <form action="https://formspree.io/f/xgogardy" method="POST" class="space-y-5 text-xs">
                     <div>
-                        <label class="block text-[11px] font-bold text-slate-400 uppercase mb-1.5">お名前 / Name *</label>
-                        <input type="text" name="お名前" required placeholder="山田 太郎 / Taro Yamada" class="w-full px-4 py-3 bg-slate-50 border border-slate-100 rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-slate-300">
+                        <label class="block font-bold text-slate-700 mb-1.5 uppercase tracking-wide">お名前 / Name <span class="text-red-500">*</span></label>
+                        <input type="text" name="お名前" required placeholder="山田 太郎 / Taro Yamada" class="w-full px-4 py-3 bg-slate-50 border border-slate-200/60 rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-emerald-500 focus:bg-white transition-all">
                     </div>
                     
                     <div>
-                        <label class="block text-[11px] font-bold text-slate-400 uppercase mb-1.5">会社名 / Company</label>
-                        <input type="text" name="会社名" placeholder="株式会社サンプル" class="w-full px-4 py-3 bg-slate-50 border border-slate-100 rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-slate-300">
+                        <label class="block font-bold text-slate-700 mb-1.5 uppercase tracking-wide">会社名 / Company</label>
+                        <input type="text" name="会社名" placeholder="株式会社サンプル" class="w-full px-4 py-3 bg-slate-50 border border-slate-200/60 rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-emerald-500 focus:bg-white transition-all">
                     </div>
                     
-                    <div class="grid grid-cols-1 md:grid-cols-2 gap-4">
+                    <div class="grid grid-cols-1 sm:grid-cols-2 gap-4">
                         <div>
-                            <label class="block text-[11px] font-bold text-slate-400 uppercase mb-1.5">メール / Email *</label>
-                            <input type="email" name="email" required placeholder="you@example.com" class="w-full px-4 py-3 bg-slate-50 border border-slate-100 rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-slate-300">
+                            <label class="block font-bold text-slate-700 mb-1.5 uppercase tracking-wide">メール / Email <span class="text-red-500">*</span></label>
+                            <input type="email" name="email" required placeholder="you@example.com" class="w-full px-4 py-3 bg-slate-50 border border-slate-200/60 rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-emerald-500 focus:bg-white transition-all">
                         </div>
                         <div>
-                            <label class="block text-[11px] font-bold text-slate-400 uppercase mb-1.5">電話番号 / Phone</label>
-                            <input type="tel" name="電話番号" placeholder="03-1234-5678" class="w-full px-4 py-3 bg-slate-50 border border-slate-100 rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-slate-300">
+                            <label class="block font-bold text-slate-700 mb-1.5 uppercase tracking-wide">電話番号 / Phone</label>
+                            <input type="tel" name="電話番号" placeholder="03-1234-5678" class="w-full px-4 py-3 bg-slate-50 border border-slate-200/60 rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-emerald-500 focus:bg-white transition-all">
                         </div>
                     </div>
                     
                     <div>
-                        <label class="block text-[11px] font-bold text-slate-400 uppercase mb-1.5">ご興味のあるサービス / Interested Service</label>
-                        <select name="ご興味のあるサービス" class="w-full px-4 py-3 bg-slate-50 border border-slate-100 rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-slate-300 appearance-none">
+                        <label class="block font-bold text-slate-700 mb-1.5 uppercase tracking-wide">ご興味のあるサービス / Interested Service</label>
+                        <select name="ご興味のあるサービス" class="w-full px-4 py-3 bg-slate-50 border border-slate-200/60 rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-emerald-500 focus:bg-white transition-all text-slate-600 bg-none">
                             <option value="選択してください">選択してください</option>
-                            <option value="不動産管理">不動産管理</option>
-                            <option value="保育専門事務">保育専門事務</option>
-                            <option value="マーケティング支援">マーケティング支援</option>
-                            <option value="英語塾＆英語託児">英語塾＆英語託児</option>
-                            <option value="SNS運用・Webデザイン">SNS運用・Webデザイン</option>
-                            <option value="オンライン事務代行">オンライン事務代行</option>
+                            <option value="不動産管理">PRO ESTATE 不動産管理</option>
+                            <option value="保育専門事務">PROSKU 保育専門事務</option>
+                            <option value="マーケティング支援">MARKETING GUEST マーケティング支援</option>
+                            <option value="英語塾＆英語託児">ENGHOUSE 英語塾＆英語託児</option>
+                            <option value="SNS運用・Webデザイン">PRODESIGN SNS運用・Webデザイン</option>
+                            <option value="オンライン事務代行">PROONLINE オンライン事務代行</option>
                         </select>
                     </div>
                     
                     <div>
-                        <label class="block text-[11px] font-bold text-slate-400 uppercase mb-1.5">ご相談内容 / Message *</label>
-                        <textarea name="ご相談内容" required rows="4" placeholder="現状の課題やご要望について、思いつく範囲でご記入ください。" class="w-full px-4 py-3 bg-slate-50 border border-slate-100 rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-slate-300 resize-none"></textarea>
+                        <label class="block font-bold text-slate-700 mb-1.5 uppercase tracking-wide">ご相談内容 / Message <span class="text-red-500">*</span></label>
+                        <textarea name="ご相談内容" required rows="5" placeholder="現状の課題やアウトソーシングしたい業務について、お気軽にご記入ください。" class="w-full px-4 py-3 bg-slate-50 border border-slate-200/60 rounded-lg text-xs focus:outline-none focus:ring-1 focus:ring-emerald-500 focus:bg-white transition-all resize-none"></textarea>
                     </div>
                     
-                    <div class="flex items-center gap-2">
-                        <input type="checkbox" id="privacy" required class="rounded text-slate-900 focus:ring-slate-900 border-slate-300">
-                        <label for="privacy" class="text-[10px] text-slate-500">
-                            個人情報の取り扱い・プライバシーポリシーに同意します。
+                    <div class="flex items-start gap-2.5 pt-1">
+                        <input type="checkbox" id="privacy-policy" required class="rounded text-emerald-600 focus:ring-emerald-500 border-gray-300 mt-0.5">
+                        <label for="privacy-policy" class="text-[11px] text-gray-500 leading-tight">
+                            個人情報の取り扱い、及びプライバシーポリシーに同意の上、送信します。
                         </label>
                     </div>
                     
-                    <button type="submit" class="w-full bg-emerald-500 hover:bg-emerald-600 text-white font-bold py-3.5 rounded-lg text-xs transition-all flex items-center justify-center gap-2 shadow-lg shadow-emerald-500/20">
-                        送信する / Send Inquiry
+                    <button type="submit" class="w-full bg-[#007a37] hover:bg-[#005c29] text-white font-bold py-4 rounded-lg text-xs transition-all flex items-center justify-center gap-2 shadow-md shadow-emerald-700/10 tracking-widest uppercase">
+                        <i class="fa-regular fa-paper-plane"></i>
+                        <span>送信する / Send Inquiry</span>
                     </button>
                 </form>
             </div>
+            
         </div>
     </section>
 
-    <footer class="bg-slate-900 text-slate-500 py-12 text-center text-xs">
-        <p class="text-slate-400 font-bold mb-2">UBIPRO</p>
-        <p>&copy; 2026 UBIPRO. All rights reserved.</p>
+    <!-- FOOTER -->
+    <footer class="bg-slate-900 text-slate-400 py-12 text-center text-[11px] border-t border-slate-800">
+        <div class="max-w-6xl mx-auto px-6 space-y-4">
+            <p class="text-white font-bold text-sm tracking-widest font-serif">UbiPro</p>
+            <p class="text-slate-500">TOKYO CONSULTING GROUP</p>
+            <div class="w-12 h-[1px] bg-emerald-600 mx-auto my-2"></div>
+            <p>&copy; 2026 UbiPro Inc. All rights reserved.</p>
+        </div>
     </footer>
 
 </body>
